@@ -5,7 +5,7 @@
 2. Numbered #2
 
    ===== =====
-     A   not A
+      A  not A
    ===== =====
    False True
    True  False
