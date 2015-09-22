@@ -1,0 +1,21 @@
+* List item #1
+* List item #2
+
+1. Numbered #1
+2. Numbered #2
+
+   ===== =====
+     A   not A
+   ===== =====
+   False True
+   True  False
+   ===== =====
+
+Doc-ex1_
+
+.. _Doc-ex1: https://github.com/sarahabrahamson/Doc-ex1
+
+    def add(x, y):
+       return x + y
+
+Normal text paragraph.
